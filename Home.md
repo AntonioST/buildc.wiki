@@ -31,7 +31,8 @@ Ant for Java
 * [java-application](./ant/java-application.md)
 * [java-coverage](./ant/java-coverage.md)
 * [java-ivy](./ant/java-ivy.md)
-* [java-java.](./ant/java-javadoc.md)
+* [java-javdoc](./ant/java-javadoc.md)
+* [java-javdoc-doclet](./ant/java-javadoc-doclet.md) _(page not created)_
 * [java-publish](./ant/java-publish.md)
 
 ### Utility Task
