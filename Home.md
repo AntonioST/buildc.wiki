@@ -1,42 +1,46 @@
-# Welcome
+Project Build Script Collections
+================================
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+The Build System used in my project.
 
-## Wiki features
+Basic Information
+-----------------
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax.
+* __version__
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+    2
 
-Go ahead and try:
+Usage
+-----
 
-```
-$ git clone https://AntonioST@bitbucket.org/AntonioST/buildc.git/wiki
-```
+For Java Project with apache ant build as example, copy directory `.ant/` to your project, and write in your `build.xml`
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+    <import file=".ant/build-java.xml"/>
 
-## Syntax highlighting
+then you can use any task defined in the `build-java.xml`
 
+-------------------------------------------------------------------------------
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
+Ant for Java
+------------
 
-[Pygments]: http://pygments.org/
+* [build-java.xml](./ant/build-java.md)
 
+### Build Extension Task
 
-Here's an example of some Python code:
+* [java-application](./ant/java-application.md)
+* [java-coverage](./ant/java-coverage.md)
+* [java-ivy](./ant/java-ivy.md)
+* [java-java.](./ant/java-javadoc.md)
+* [java-publish](./ant/java-publish.md)
 
-```
-#!python
+### Utility Task
 
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
+* [ant-exist](./ant/ant-exist.md)
+* [ant-git](./ant/ant-git.md)
+* [ant-classpath](./ant/ant-classpath.md)
+* [ant-make](./ant/ant-make.md)
+* [ant-groovy](./ant/ant-groovy.md)
+* [ant-scala](./ant/ant-scala.md)
+* [ant-clojure](./ant/ant-clojure.md)
 
-
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
-
-
-Have fun!
