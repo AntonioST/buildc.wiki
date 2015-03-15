@@ -4,6 +4,8 @@ Build Script Template
 Basic Information
 -----------------
 
+* __file__ :
+
 Project Layout
 --------------
 

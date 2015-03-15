@@ -1,12 +1,12 @@
 Build Script Template
 =====================
 
-[java-ivy.xml](/.ant/java-ivy.xml)
+provide ivy retrieve task.
 
 Basic Information
 -----------------
 
-provide ivy retrieve task.
+* __file__ : java-ivy.xml
 
 Retrieve Pattern
 ----------------

@@ -1,12 +1,12 @@
 Build Script Template
 =====================
 
-[java-coverage.xml](/.ant/java-coverage.xml)
+provide code coverage task. use [JaCoCo][ant-jacoco]
 
 Basic Information
 -----------------
 
-provide code coverage task. use [JaCoCo][ant-jacoco]
+* __file__ : java-coverage.xml
 
 Project Layout
 --------------

@@ -1,12 +1,12 @@
 Build Java
 ==========
 
-[build-java.xml](/.ant/build-java.xml)
+Basic working flow for java development.
 
 Basic Information
 -----------------
 
-Basic working flow for java development.
+* __file__ : build-java.xml
 
 Project Layout
 --------------

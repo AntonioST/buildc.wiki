@@ -1,12 +1,12 @@
 Build Script Template
 =====================
 
-[java-publish.xml](/.ant/java-publish.xml)
+provide publish relative task. Use ivy
 
 Basic Information
 -----------------
 
-provide publish relative task. Use ivy
+* __file__ : java-publish.xml
 
 Task Graph
 ----------

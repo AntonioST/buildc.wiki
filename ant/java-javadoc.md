@@ -1,12 +1,12 @@
 Build Script Template
 =====================
 
-[java-javadoc.xml](/.ant/java-javadoc.xml)
+provide javadoc task
 
 Basic Information
 -----------------
 
-provide javadoc task
+* __file__ : java-javadoc.xml
 
 -------------------------------------------------------------------------------
 

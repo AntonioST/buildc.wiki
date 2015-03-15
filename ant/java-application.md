@@ -1,12 +1,12 @@
 Build Script Template
 =====================
 
-[java-application.xml](/.ant/java-application.xml)
+provide java application relative task which has the main class in the project.
 
 Basic Information
 -----------------
 
-provide java application relative task which has the main class in the project.
+* __file__ : java-application.xml
 
 Task Graph
 ----------
